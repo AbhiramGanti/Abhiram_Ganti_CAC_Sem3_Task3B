@@ -1,0 +1,3 @@
+## 2024-05-10 - Adding alt text to placeholder images
+**Learning:** In projects heavily utilizing placeholder images, strict visual descriptions for `alt` text can contradict the intended context and confuse users relying on screen readers.
+**Action:** Always derive the `alt` text from the surrounding semantic HTML (like headings) rather than the literal visual representation of the image file, to ensure the alt text remains context-appropriate even when the image file is a placeholder.
