@@ -1,0 +1,3 @@
+## 2024-05-12 - Added context-appropriate alt attributes
+**Learning:** Found several images with either no `alt` attribute or placeholder `alt="alt text"`. Using `str_replace` or Git merge diff based on surrounding text context is effective for adding context-appropriate descriptions, but trace output limits must be considered during exploration.
+**Action:** When adding `alt` attributes, always run targeted `sed` commands (e.g. `sed -n 'X,Yp' file`) to fetch the exact context without truncation, to ensure descriptions correctly match the surrounding text (like headings) and placeholders are fully eliminated. Ensure `test-results/` artifacts from tests like Playwright are removed.
