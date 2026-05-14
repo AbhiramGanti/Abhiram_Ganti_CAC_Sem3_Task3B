@@ -1,0 +1,3 @@
+## 2024-05-14 - Contextual Alt Text for Placeholders
+**Learning:** When adding accessibility to projects where images might be placeholders (e.g. named "Picture 1.png" or "image 2.png"), purely literal visual descriptions can be misleading. The `alt` text is much more useful to screen readers if it is inferred from the surrounding contextual headings and text rather than strictly describing the visual content of the placeholder itself.
+**Action:** In future accessibility passes, evaluate the surrounding document context (like headings and nearby paragraphs) to craft `alt` text that conveys the intended meaning of the image within the document, rather than just what the image looks like.
