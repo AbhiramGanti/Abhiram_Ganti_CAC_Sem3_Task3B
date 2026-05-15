@@ -1,0 +1,3 @@
+## 2024-05-24 - Contextual Image Alt Text Replacement
+**Learning:** Found a pattern where images in the application had missing `alt` attributes or placeholder text (`alt="alt text"`). While visually fine, this significantly impairs screen reader accessibility. By examining surrounding textual content (paragraphs and headings), we can infer accurate, descriptive `alt` text for images.
+**Action:** When adding or fixing image alt text in the future, always read the surrounding context to create descriptions that enhance the accessibility experience rather than strictly visual descriptions, ensuring users relying on screen readers receive meaningful information.
