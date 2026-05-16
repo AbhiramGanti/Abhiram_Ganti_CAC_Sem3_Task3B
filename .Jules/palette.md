@@ -1,0 +1,3 @@
+## 2024-05-19 - Adding alt text dynamically based on adjacent context rather than purely visual descriptions
+**Learning:** When images in a document serve as functional illustrations of data (e.g., charts about inequality or displacement) and visually generic filenames (like "Picture 4.png" or "image 1.png") are used, describing the literal image can be less helpful than inferring the image's intended context from surrounding headings and paragraphs. This ensures screen reader users understand the *purpose* of the image in the narrative flow.
+**Action:** When auditing `alt` tags, always cross-reference the image's surrounding content to formulate descriptive text, especially in data-heavy or narrative-driven static sites.
