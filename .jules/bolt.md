@@ -1,0 +1,3 @@
+## 2024-05-18 - Heavy Initial Load on Static SPA Architecture
+**Learning:** This static site architecture uses a single long HTML page with numerous below-the-fold images and an embedded video iframe, leading to a massive initial payload that blocks the main thread and delays Time to Interactive (TTI) since all resources load synchronously by default.
+**Action:** When working with single-page static sites that stack all content sections, aggressively apply native lazy loading (`loading="lazy"`) to all media not immediately visible in the initial viewport to defer network requests and improve perceived load times.
