@@ -1,0 +1,3 @@
+## 2024-05-18 - Context-Driven Alt Text for Placeholders
+**Learning:** Images in this application serve primarily as thematic placeholders rather than detailed visual diagrams, meaning literal visual descriptions are often unhelpful or confusing for screen reader users. The most meaningful accessibility context comes from the surrounding headings and paragraph structure.
+**Action:** When adding `alt` text to images in this application, infer the description from the immediately preceding headings and textual context rather than attempting to literally describe the image file itself.
