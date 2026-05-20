@@ -1,0 +1,3 @@
+## 2024-05-19 - Context-Driven Alt Text for Enhanced Accessibility
+**Learning:** For images missing descriptive context (e.g., placeholder or vague visuals), the most accessible `alt` text is not a literal description of the image file, but rather a description derived directly from the surrounding document text (like headings or paragraphs) to accurately reflect the image's intended structural context.
+**Action:** Always infer and construct `alt` text based on the immediate contextual text surrounding an image, especially when the image name or visual content is vague, to provide meaningful information to screen readers.
