@@ -1,0 +1,3 @@
+## 2025-05-19 - Native Lazy Loading for Static Assets
+**Learning:** In purely static HTML websites with large image assets, manual optimization is required. Unlike modern frameworks that handle asset optimization automatically, injecting `loading="lazy"` into `<img>` tags provides an immediate, significant performance boost by deferring the loading of off-screen images without breaking functionality or adding dependencies.
+**Action:** Always check for native lazy loading opportunities on static HTML projects containing large image assets below the fold. Ensure modifications via scripts preserve existing attribute formatting and whitespace structure to maintain code readability.
