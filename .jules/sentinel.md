@@ -1,0 +1,4 @@
+## 2024-05-20 - Reverse Tabnabbing in target="_blank" Links
+**Vulnerability:** External links (e.g., to reference articles or other domains) used `target="_blank"` without the `rel="noopener noreferrer"` attribute.
+**Learning:** This is a common oversight in static HTML pages where external resources are linked. If an attacker controls the target page, they can use `window.opener.location` to navigate the original page to a malicious phishing site (reverse tabnabbing). This happens because `target="_blank"` inherently grants the new page partial control over the original window.
+**Prevention:** Always pair `target="_blank"` with `rel="noopener noreferrer"` on anchor tags. In static sites without automated linters, manual review or automated scripts (like the Playwright script used here) are required to catch these.
