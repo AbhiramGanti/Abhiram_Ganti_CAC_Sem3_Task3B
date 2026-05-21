@@ -1,0 +1,3 @@
+## 2024-05-21 - Manual lazy loading required for static assets
+**Learning:** The repository uses a purely static, unbundled architecture with heavy image assets (up to 2.1MB) that block the main thread and delay LCP. Native browser features like `loading="lazy"` must be manually applied to below-the-fold elements to optimize performance.
+**Action:** When working on this or similar static codebases without build tools, manually inject `loading="lazy"` into `<img>` or `<iframe>` tags that are below the fold to improve initial page load times and decrease bandwidth usage.
