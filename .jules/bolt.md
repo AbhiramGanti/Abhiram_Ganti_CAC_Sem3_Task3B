@@ -1,0 +1,3 @@
+## 2024-05-20 - Native Asset Optimization in Unbundled Static Architectures
+**Learning:** In purely static repositories without a build step or bundler (e.g. no Webpack/Vite, no package.json), images block the main thread and delay LCP significantly if loaded synchronously, as there are no build-time optimizations (like next/image or responsive srcset generation). Since we cannot rely on bundler-injected optimizations, we must manually apply native browser APIs like `loading="lazy"` to all below-the-fold assets.
+**Action:** When working in unbundled static sites, manually enforce native `loading="lazy"` attributes via Python scripts to implement asset deferral idempotently. Always use a regex that preserves original indentation to pass format checks in code review.
