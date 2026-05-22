@@ -1,0 +1,4 @@
+## 2024-05-18 - Reverse Tabnabbing in Vanilla HTML Projects
+**Vulnerability:** External links (`<a target="_blank">`) were missing `rel="noopener noreferrer"`.
+**Learning:** In purely static, vanilla HTML repositories without modern frameworks (like React or Angular, which often auto-inject these attributes), developers must manually add `rel="noopener noreferrer"`. Otherwise, the target site can hijack the opening tab's window object via `window.opener`, enabling phishing attacks (reverse tabnabbing).
+**Prevention:** Establish a habit of searching for `target="_blank"` and appending `rel="noopener noreferrer"` across all static HTML templates during development, or configure a linter to catch missing attributes.
