@@ -1,0 +1,3 @@
+## 2024-05-22 - Manual lazy loading for static architectures
+**Learning:** The repository uses a purely static, unbundled architecture with heavy image assets (up to 2.1MB) that block the main thread and delay LCP. Modern web frameworks often handle this, but here it must be done manually.
+**Action:** Always manually apply native browser features like `loading="lazy"` to below-the-fold `<img>` and `<iframe>` elements to optimize performance when working in static HTML repositories without bundlers.
