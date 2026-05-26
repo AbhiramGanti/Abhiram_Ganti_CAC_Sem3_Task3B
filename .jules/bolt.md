@@ -1,0 +1,3 @@
+## 2024-05-27 - Lazy Loading Heavy Assets in Static Unbundled Architecture
+**Learning:** The repository uses a purely static, unbundled architecture with heavy image assets (up to 2.1MB) that block the main thread and delay LCP. Native browser features like `loading="lazy"` must be manually applied to below-the-fold elements to optimize performance, rather than relying on a bundler.
+**Action:** Always check `img` tags in raw HTML files for `loading="lazy"` in this repository and apply it manually to below-the-fold assets, ensuring idempontency and preserving original indentation when scripting modifications.
