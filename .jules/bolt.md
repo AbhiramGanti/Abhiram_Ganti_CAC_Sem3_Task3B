@@ -1,0 +1,3 @@
+## 2024-05-28 - Heavy image assets in unbundled static architectures block LCP
+**Learning:** This repository uses a purely static, unbundled architecture with very heavy image assets (up to 2.1MB) that block the main thread and delay the Largest Contentful Paint (LCP) and overall page load performance. Native browser features like `loading="lazy"` are not applied by default in plain HTML projects.
+**Action:** Always manually apply `loading="lazy"` to below-the-fold elements to optimize performance when working with unbundled static HTML that lacks a modern build step or automated asset optimization.
