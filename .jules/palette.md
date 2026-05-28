@@ -1,0 +1,3 @@
+## 2024-05-28 - Adding Contextual Alt Text
+**Learning:** For accessibility in informational websites where images often serve as charts, banners, or visual aids, literal descriptions of the image content (e.g., 'Bar chart' or generic 'alt text') are less helpful than using the surrounding textual context to provide descriptive `alt` text. This ensures screen readers convey the semantic meaning of the image within the article's flow.
+**Action:** Always derive `alt` text from surrounding headings or explanatory text rather than generic placeholders or strict visual descriptions when dealing with content-heavy articles or data visualizations.
