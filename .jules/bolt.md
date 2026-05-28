@@ -1,0 +1,3 @@
+## 2024-05-28 - Lazy Loading in Unbundled Architecture
+**Learning:** In a purely static, unbundled architecture with heavy image assets that block the main thread and delay LCP, native browser features like `loading="lazy"` must be manually applied to below-the-fold elements to optimize performance. Above-the-fold images (like primary logos) should explicitly exclude lazy loading to prevent delaying critical asset load.
+**Action:** When working on unbundled static sites, always check for below-the-fold images and manually apply `loading="lazy"`, ensuring above-the-fold elements remain synchronous.
