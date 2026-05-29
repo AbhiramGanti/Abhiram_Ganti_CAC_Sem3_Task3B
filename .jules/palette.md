@@ -1,0 +1,3 @@
+## 2024-05-18 - Context-Driven Alt Text for Ambiguous Images
+**Learning:** When images are heavily reliant on placeholders or generic files (e.g., "Picture 1.png") that do not inherently describe the content, inferring descriptive `alt` text exclusively from surrounding contextual headings provides the most accurate and accessible experience for screen readers, while bypassing the anti-pattern of literal visual descriptions for placeholder graphics.
+**Action:** Always inspect the document hierarchy (like `<h1>`, `<h2>`) immediately preceding generic images to craft context-aware `alt` text rather than generic labels.
