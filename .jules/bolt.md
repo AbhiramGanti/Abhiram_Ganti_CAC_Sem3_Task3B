@@ -1,0 +1,3 @@
+## 2024-06-01 - Optimizing large images in static, unbundled architectures
+**Learning:** This repository uses a purely static, unbundled architecture with heavy image assets (up to 2.1MB) that block the main thread and delay Largest Contentful Paint (LCP). Native browser features like `loading="lazy"` must be manually applied to below-the-fold elements to optimize performance, as there are no bundlers to automate this.
+**Action:** When working in simple static HTML environments, prioritize native HTML performance attributes (like `loading="lazy"`) for assets that appear below the fold, explicitly omitting above-the-fold elements like logos to avoid performance anti-patterns.
