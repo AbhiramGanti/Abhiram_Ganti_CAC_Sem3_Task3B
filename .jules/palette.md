@@ -1,0 +1,3 @@
+## 2024-05-19 - Inferring alt text context from content structure
+**Learning:** In projects where descriptive image filenames are absent and visual images are contextually dependent (e.g. placeholders or generic names like 'image 4.png'), generic alt text like 'alt text' fails screen readers. Alt descriptions must be inferred structurally by analyzing the surrounding DOM context, such as adjacent headings (`<h2>`, `<h3>`) and paragraph content, to accurately describe the image's role in the document flow.
+**Action:** Always map images to their surrounding structural context (headings, section topics) rather than relying solely on visual inspection when adding `alt` attributes to ensure semantic accuracy for assistive technologies.
