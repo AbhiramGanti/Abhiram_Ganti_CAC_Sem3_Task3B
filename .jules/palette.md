@@ -1,0 +1,3 @@
+## 2024-05-31 - Context-Aware Alt Text Injection
+**Learning:** In purely static repositories containing heavy image assets and graphs, generic placeholders like 'alt text' or missing attributes completely sever the accessibility of the content. Relying on surrounding headings and paragraph descriptions is highly effective for inferring context-aware alt text for complex data visualizations when raw data isn't directly exposed in the DOM.
+**Action:** Always cross-reference surrounding typography (e.g., adjacent `<h2>` or `<p>` tags) when assigning missing `alt` attributes to unlabelled imagery in static sites to ensure screen readers receive meaningful context rather than redundant visual descriptors.
