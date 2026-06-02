@@ -1,0 +1,4 @@
+## 2024-05-24 - Reverse Tabnabbing Vulnerability
+**Vulnerability:** Found multiple `target="_blank"` anchor tags without `rel="noopener noreferrer"`.
+**Learning:** This occurs when developers open external links in a new tab for user experience but are unaware of the security implications. Without `rel="noopener noreferrer"`, the newly opened tab gains partial access to the originating window's object via `window.opener`. A malicious external site could use this to execute a reverse tabnabbing attack, redirecting the original page to a phishing site or stealing information.
+**Prevention:** Always pair `target="_blank"` with `rel="noopener noreferrer"` when linking to external domains. Consider using automated tools like ESLint (with `eslint-plugin-react`'s `jsx-no-target-blank` or similar HTML linters) to enforce this rule during development.
