@@ -1,0 +1,3 @@
+## 2024-05-18 - Replacing redundant `alt text` and adding missing `alt` attributes with heading-inferred descriptions.
+**Learning:** Using placeholder text like "alt text" or prefixing descriptions with "Picture of" is redundant for screen readers, while leaving the `alt` attribute missing violates WCAG guidelines.
+**Action:** Always ensure all `<img>` tags have descriptive `alt` text that clarifies the purpose and context of the image, deriving details from nearby headers or content if visual descriptions are unavailable, avoiding the use of redundant "Picture of" prefixes or literal file names.
