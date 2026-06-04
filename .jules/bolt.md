@@ -1,0 +1,3 @@
+## 2024-06-03 - Lazy-Loading Optimization in Static Architecture
+**Learning:** This repository uses a purely static, unbundled architecture with heavy image assets (up to 2.1MB) that block the main thread and delay LCP. Native browser features like `loading="lazy"` must be manually applied to below-the-fold elements to optimize performance, but critical above-the-fold assets (e.g., logos) must be excluded to avoid performance regressions.
+**Action:** Always verify if heavy image assets below the fold lack `loading="lazy"`, inject it where missing, and explicitly verify that critical above-the-fold assets remain synchronously loaded.
