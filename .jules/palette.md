@@ -1,0 +1,3 @@
+## 2024-06-05 - Context-Inferred Alt Text
+**Learning:** Some images act as visual anchors or placeholders where literal visual descriptions (e.g., "Graph", "Map or chart") are inaccurate, unverified, or redundant. For accessibility, alt text must sometimes be inferred directly from the surrounding document context (e.g., headings or adjacent text) rather than describing the image file's visual contents, especially when the repo contains complex data visualizations or placeholder graphics.
+**Action:** When adding `alt` text to images in static sites heavily relying on contextual headers or unverified generic assets, derive the `alt` description exclusively from the surrounding textual context instead of relying on explicit visual descriptors, unless visually verified.
