@@ -1,0 +1,3 @@
+## 2024-06-06 - Context-Derived Alt Text for Placeholder Images
+**Learning:** When images are visually just placeholders or generic representations, literal descriptions of the image content are less useful for accessibility than context-derived descriptions. We must infer the purpose of the image from surrounding headings and text, and avoid redundant prefixes like "An image representing" since screen readers announce the element role inherently.
+**Action:** When adding alt text, use the surrounding context (like headers or paragraph summaries) to provide meaningful descriptions instead of literal visual descriptions of generic images.
