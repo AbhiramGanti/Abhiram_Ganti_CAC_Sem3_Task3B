@@ -1,0 +1,3 @@
+## 2024-06-10 - Unbundled Architecture Bottleneck
+**Learning:** This repository uses a strictly static, unbundled architecture with very large image assets (up to 2.1MB, like `bannerimg.png`) that block the main thread and severely delay Largest Contentful Paint (LCP) because there is no bundler to handle image optimization or automatic code splitting.
+**Action:** When working in this static environment, native browser features like `loading="lazy"` must be manually applied to all below-the-fold elements (images, iframes) while being careful to preserve exact HTML formatting. Also, ensure above-the-fold elements (e.g. `logo.png`) are explicitly excluded to prevent performance anti-patterns.
