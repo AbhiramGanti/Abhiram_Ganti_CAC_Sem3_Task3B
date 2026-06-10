@@ -1,0 +1,3 @@
+## 2024-05-18 - Accessibility for informational images and charts
+**Learning:** Found that this site relies heavily on images (like graphs, maps, and infographics) for conveying core information, but lacked meaningful `alt` text. While decorative images can have empty `alt`, omitting them from informational charts removes critical data context for screen reader users.
+**Action:** When adding or updating graphs, charts, or contextual images in this repository, always derive detailed `alt` text descriptions from adjacent headings or textual summaries to ensure screen readers receive the equivalent context as visual users.
