@@ -1,0 +1,3 @@
+## 2024-05-18 - Images missing alt text and literal visual descriptions
+**Learning:** Found several images in index.html with missing alt text, or alt text literally describing the image without providing context. Screen readers rely on alt text to understand the context of images in the flow of the document, so it's critical to derive contextual descriptions from adjacent headings or paragraphs, instead of generic descriptors like "alt text" or literal visual summaries.
+**Action:** Always derive context-appropriate alt descriptions from surrounding text for accessibility. Remove literal descriptor prefixes like "image of".
