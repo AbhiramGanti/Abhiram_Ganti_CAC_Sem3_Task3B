@@ -1,0 +1,3 @@
+## 2024-06-16 - Auditing generic placeholder alt texts
+**Learning:** Found an accessibility issue pattern specific to this app's components: inline images frequently used either missing `alt` attributes or the completely unhelpful placeholder `alt="alt text"`. This generic placeholder defeats the purpose of screen readers, which already announce elements as images.
+**Action:** Always inspect actual `alt` attribute values when auditing static sites rather than just checking for the existence of the `alt` attribute itself, ensuring descriptions are semantic, visually descriptive, and avoid redundant language like "image of".
