@@ -1,0 +1,3 @@
+## 2024-05-24 - Contextual Alt Text for Data Visualizations
+**Learning:** Data-heavy images (like graphs and charts) in this application often use generic placeholder alt text (e.g., "alt text") or omit the attribute entirely, relying solely on surrounding paragraphs. This forces screen reader users to synthesize data from disjointed text rather than getting a concise, descriptive overview directly from the image.
+**Action:** When adding or updating data visualizations, explicitly extract specific metrics, trends, or geographical regions mentioned in the surrounding narrative text and embed them directly into the `alt` attribute to ensure semantic accuracy and immediate accessibility.
