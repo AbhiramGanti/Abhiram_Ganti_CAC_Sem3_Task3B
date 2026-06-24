@@ -1,0 +1,3 @@
+## 2024-06-25 - Data-Heavy Image Alt Text Constraints
+**Learning:** When describing data-heavy images (e.g., graphs, maps) with `alt` text, generic summaries are insufficient for accessibility. The specific metrics, trends, or geographical regions mentioned in the surrounding narrative text must be directly extracted and included.
+**Action:** Always extract and integrate specific context metrics (like exact tonnages, dates, or regional breakdowns) from surrounding HTML narrative when generating alt text for charts and graphs to meet accessibility standards.
