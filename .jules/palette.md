@@ -1,0 +1,3 @@
+## 2024-05-15 - Redundant alt text anti-pattern for data-heavy images
+**Learning:** When adding `alt` text to data-heavy images (e.g., graphs, maps) where the specific metrics or trends are already explicitly described in the surrounding narrative text, use a concise identifier (e.g., 'Bar chart of metallic ore production') instead of repeating the data. Repeating surrounding metrics in the `alt` attribute creates redundant verbosity for screen readers and is considered an accessibility anti-pattern.
+**Action:** Identify if the data is already described in the adjacent text. If so, simply describe what the image is (e.g., 'Graph showing ST Household Tax Data') rather than repeating the specific data points in the `alt` text.
