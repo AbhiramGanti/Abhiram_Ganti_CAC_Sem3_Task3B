@@ -1,0 +1,3 @@
+## 2025-06-27 - Widespread missing alt text in static informational pages
+**Learning:** Document-style static websites (like this repository covering income inequality in India) often rely heavily on complex informational graphics (charts, graphs, illustrations) but frequently lack any semantic `alt` attributes, relying on generic placeholders like `alt="alt text"`.
+**Action:** When working on similar static sites, aggressively grep for `<img` tags and cross-reference them with surrounding text to inject rich, context-aware `alt` descriptions that summarize the data (e.g., "Line graph of metallic ores production from 2000-01 to 2015-16") rather than just describing the image superficially.
