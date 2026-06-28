@@ -1,0 +1,3 @@
+## 2024-06-28 - Avoid Redundant Alt Text for Described Data Visualizations
+**Learning:** When data visualizations (like charts and graphs) have their specific metrics and trends explicitly described in the surrounding text or narrative, the `alt` text should not repeat this data. Repeating the same data points creates redundant verbosity for screen reader users and is an accessibility anti-pattern.
+**Action:** Use a concise identifier (e.g., 'Chart of tribal displacement by project type' or 'Bar chart of metallic ore production') for the `alt` text of data-heavy images if the surrounding context already provides the detailed explanation.
