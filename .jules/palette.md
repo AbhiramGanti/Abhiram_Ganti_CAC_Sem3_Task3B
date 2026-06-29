@@ -1,0 +1,3 @@
+## 2024-06-28 - Accurate Alt Text from Surrounding Headings
+**Learning:** In static HTML documents without explicit captions, surrounding descriptive text and headings often provide the most accurate semantic context for images and charts. When generating `alt` text for data-heavy images (e.g., "Matalic Ores from 2000-01 to 2015-16"), extracting the direct context prevents hallucination and ensures screen readers receive the precise information intended by the author.
+**Action:** When adding `alt` text to multiple images in a document, systematically extract and verify the specific surrounding HTML block (using tools like `sed` or `grep` on exact line numbers) for each individual image to formulate contextually accurate descriptions instead of making assumptions.
